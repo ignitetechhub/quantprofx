@@ -1,0 +1,21 @@
+{
+  "name": "copytrade-bot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:server": "pnpm --filter server dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter server start:prod",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm -r typecheck",
+    "set-webhook": "pnpm --filter server set-webhook",
+    "create-helius-webhook": "pnpm --filter server create-helius-webhook"
+  },
+  "packageManager": "pnpm@9.11.0",
+  "devDependencies": {
+    "@flydotio/dockerfile": "^0.7.15",
+    "esbuild": "0.23"
+  }
+}
